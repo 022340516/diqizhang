@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D数据可视化展示中心</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header>
+        <nav>
+            <div class="logo">🎯 3D数据可视化</div>
+            <ul class="nav-links">
+                <li><a href="#bar3d">3D柱形图</a></li>
+                <li><a href="#wave">波动动画</a></li>
+                <li><a href="#geo">航线地图</a></li>
+                <li><a href="#peaks">Peaks曲面</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 3D柱状图 -->
+        <section id="bar3d" class="chart-section">
+            <div class="chart-header">
+                <h2 class="chart-title">📊 习题1：3D柱形图</h2>
+                <div class="chart-controls">
+                    <button class="control-btn" onclick="resetBarView()">🔄 重置视角</button>
+                    <button class="control-btn" onclick="changeBarColor()">🎨 切换配色</button>
+                    <button class="control-btn" onclick="randomizeBarData()">🎲 随机数据</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="bar3d-canvas" width="800" height="500"></canvas>
+            </div>
+        </section>
+
+        <!-- 波动动画 -->
+        <section id="wave" class="chart-section">
+            <div class="chart-header">
+                <h2 class="chart-title">🌊 习题2：衰减正弦波动画</h2>
+                <div class="chart-controls">
+                    <button class="control-btn" id="wave-play" onclick="toggleWave()">▶️ 播放</button>
+                    <button class="control-btn" onclick="resetWave()">🔄 重置</button>
+                    <button class="control-btn" onclick="changeWaveSpeed()">⚡ 调速</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="wave-canvas" width="800" height="500"></canvas>
+            </div>
+        </section>
+
+        <!-- 地理地图 -->
+        <section id="geo" class="chart-section">
+            <div class="chart-header">
+                <h2 class="chart-title">🗺️ 习题3：北京→吉隆坡航线图</h2>
+                <div class="chart-controls">
+                    <button class="control-btn" onclick="resetGeo()">🔄 重置视图</button>
+                    <button class="control-btn" onclick="toggleGeoStyle()">🎨 切换样式</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="geo-canvas" width="800" height="500"></canvas>
+            </div>
+        </section>
+
+        <!-- Peaks曲面 -->
+        <section id="peaks" class="chart-section">
+            <div class="chart-header">
+                <h2 class="chart-title">⛰️ 习题4：Peaks函数3D曲面图</h2>
+                <div class="chart-controls">
+                    <button class="control-btn" onclick="resetPeaksView()">🔄 重置视角</button>
+                    <button class="control-btn" onclick="changePeaksColor()">🎨 切换配色</button>
+                    <button class="control-btn" onclick="togglePeaksWireframe()">🕸️ 网格</button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="peaks-canvas" width="800" height="500"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

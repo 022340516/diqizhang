@@ -1,0 +1,126 @@
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器和IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# 临时文件和缓存
+*.tmp
+*.temp
+*.cache
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# 依赖和包管理
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 构建输出
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+*.lcov
+
+# 环境配置
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 日志文件
+logs/
+*.log
+
+# 运行时数据
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# Jupyter Notebook检查点
+.ipynb_checkpoints/
+
+# Python相关（如果有的话）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 图片和媒体文件（如果不需要版本控制）
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+
+# 专有文件
+*. proprietary
+*.confidential
+*.private
+
+# 特定于此项目的忽略
+auto-save-*
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Chrome和Firefox
+*.crx
+*.xpi
+
+# 调试输出
+.debug
+.vscode/launch.json
+
+# 本地配置文件
+local.json
+config.local.js
